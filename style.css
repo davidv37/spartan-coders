@@ -42,7 +42,7 @@ h1, h2, h3, .menu {
 }
 
 .menu li {
-    float: left;
+    display: flex;
 }
 
 .menu li a {
