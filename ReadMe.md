@@ -2,7 +2,7 @@
 For SHS's coding club (an official division of Hack Club), we have a website. This is designed mainly to showcase projects and contain more information about this club.
 
 # How can I access it?
-You can go to https://davidv3767.github.io/spartan-coders/ to access our website!
+You can go to https://davidv37.github.io/spartan-coders/ to access our website!
 
 ## What does the website contain?
 The website contains five pages!
